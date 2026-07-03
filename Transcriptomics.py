@@ -149,7 +149,7 @@ for i in range(len(sig_genes)):
     
     sig_data_log2fc[i,:] = np.log2((sig_data[i,:]+epsilon) / (control_mean +epsilon))
 
-#Now here's the actual code for the plot, using the seaborn package we imported at the top:
+#The actual code for the plot, using the seaborn package we imported at the top:
 
 sns_plot = sns.clustermap(sig_data_log2fc, xticklabels=samples, yticklabels= sig_genes, cmap="coolwarm", vmin=-6, vmax=6)
 
