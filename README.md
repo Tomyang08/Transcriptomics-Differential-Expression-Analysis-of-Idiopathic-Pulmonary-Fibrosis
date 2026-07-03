@@ -1,2 +1,4 @@
 # Transcriptomics-Differential-Expression-Analysis-of-Idiopathic-Pulmonary-Fibrosis
-Analyzed RNA-seq data from healthy and IPF lung tissue to identify differentially expressed genes. Performed CPM normalization, statistical testing (KS test), and Bonferroni correction, then used log₂ fold change to detect significant genes and visualized results with heatmaps and expression plots.
+Developed a Python pipeline to perform differential gene expression analysis on publicly available RNA-seq dataset with healthy lung tissue and idiopathic pulmonary fibrosis (IPF) samples published by NIH. The workflow includes data preprocessing, counts-per-million (CPM) normalization, low-expression gene filtering, statistical testing using the Kolmogorov–Smirnov test, Bonferroni multiple-testing correction, and log₂ fold-change analysis to identify significantly differentially expressed genes (DEGs).
+
+The pipeline automatically exports upregulated and downregulated DEGs and generates multiple visualizations, including clustered heatmaps of significant genes, expression bar/scatter plots for individual genes, and correlation heatmaps of DEGs.
